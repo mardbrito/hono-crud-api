@@ -1,0 +1,23 @@
+GET http://localhost:3000/notes  
+###
+GET http://localhost:3000/notes/853642da-6e54-474e-b20b-535912160fbe
+###
+POST http://localhost:3000/notes
+Content-Type: "application/json"
+
+{
+    "title": "Title two",
+    "content": "Content two"
+}
+
+###
+PUT http://localhost:3000/notes/853642da-6e54-474e-b20b-535912160fbe
+Content-Type: "application/json"
+
+{
+    "title": "Title one 1",
+    "content": "Content one 1"
+}
+###
+
+DELETE http://localhost:3000/notes/ca15e710-93fb-4aac-bbd4-c8ca987049e6
